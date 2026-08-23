@@ -1,3 +1,5 @@
 # hello-world
 This repository is for practicing the GitHub Flow
-i'm rewatching game of thrones!
+
+
+Today I'm rewatching game of thrones with my partner!
